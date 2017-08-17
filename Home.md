@@ -1,4 +1,4 @@
-# Documentation
+# WorkplaceX Documentation
 
 WorkplaceX is an open source framework to develop database applications. It's built on the following three components:
 

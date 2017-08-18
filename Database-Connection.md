@@ -1,4 +1,4 @@
-Use the BuildTool to set the database connection like this:
+Use the BuildTool to set the database connection string like this:
 
 ```
 cd BuildTool

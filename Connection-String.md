@@ -1,4 +1,4 @@
-## Set Connection String
+## Set Database Connection String
 Use the BuildTool to set the database connection string like this:
 
 ```

@@ -9,7 +9,7 @@ dotnet run -- connection --check
 
 The command "connection --check" checks the database connection.
 
-## Connection String Location
+## File Location
 Connection string is stored in the file "ConnectionManager.json". It looks like this:
 
 ```json

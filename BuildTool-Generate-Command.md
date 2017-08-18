@@ -5,8 +5,18 @@ cd BuildTool
 dotnet run -- generate
 ```
 
-For every table and every column a class is generated in the file "Database.Generate.cs". These classes contain methods to override. Override such methods in the file "Database.cs"
+For every table and every column a class is generated in the file "Database.Generate.cs". These classes contain application relevant methods to override. Override such methods in the file "Database.cs"
 
+Example of an SQL table:
+
+```sql
+CREATE TABLE HelloWorld
+(
+	Id INT PRIMARY KEY IDENTITY,
+  	Text NVARCHAR(256),
+	Number FLOAT
+)
+```	
 Example generated code in "Database.Generate.cs"
 
 ```csharp

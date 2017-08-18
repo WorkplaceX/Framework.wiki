@@ -1,4 +1,4 @@
-# BuildTool generate command
+Call generate command:
 
 ```cmd
 cd BuildTool
@@ -35,3 +35,33 @@ namespace Database.dbo
     public partial class HelloWorld_Number : Cell<HelloWorld> { }
 }
 ```
+
+Example of overriding methods for tables and columns:
+
+```csharp
+namespace Database.dbo
+{
+    public partial class HelloWorld
+    {
+        protected override void IsReadOnly(ref bool result)
+        {
+            result = true;
+        }
+    }
+
+    public partial class HelloWorld_Text
+    {
+        protected override void ColumnText(ref string result)
+        {
+            result = "Description";
+        }
+
+        protected override void CellIsReadOnly(ref bool result)
+        {
+            result = true;
+        }
+    }
+}
+```
+
+Generated table classes are used for Entity Framework poco classes. For an intuitive programming experience (meaning as close as possible to SQL development) and best performance no C# object relations are generated. Further views and tables are treated the same.

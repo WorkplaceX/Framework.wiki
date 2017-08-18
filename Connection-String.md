@@ -1,5 +1,5 @@
 ## Database Connection String
-Use the BuildTool to set the database connection string like this:
+Use BuildTool to set database connection string like this:
 
 ```
 cd BuildTool

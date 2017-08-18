@@ -76,4 +76,6 @@ namespace Database.dbo
 
 Generated table classes are used for Entity Framework poco classes. For an intuitive programming experience (meaning as close as possible to SQL development) and best performance no C# object relations are generated. Further views and tables are treated the same.
 
-![Class View](../master/Doc/Class.png)
+Example of C# class view:
+
+![Class View](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/Class.png)

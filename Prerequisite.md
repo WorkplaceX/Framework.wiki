@@ -1,6 +1,6 @@
 # Prerequisite
 
-The following components need to be installed
+The following software needs to be installed:
 
 * Visual Studio 2017
 * MS-SQL Server

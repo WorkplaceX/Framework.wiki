@@ -1,4 +1,4 @@
-Call generate command:
+Run generate command:
 
 ```cmd
 cd BuildTool

@@ -1,5 +1,5 @@
 **[Prerequisite](https://github.com/WorkplaceX/Framework/wiki/Prerequisite)**
-
+**[Folder Structure](https://github.com/WorkplaceX/Framework/wiki/Folder-Structure``)**
 
 ***
 
@@ -9,4 +9,3 @@
 * **[runSql](https://github.com/WorkplaceX/Framework/wiki/BuildTool-runSql)**
 * **[runSqlTable](https://github.com/WorkplaceX/Framework/wiki/BuildTool-runSqlTable)**
 
-**[Folder Structure](https://github.com/WorkplaceX/Framework/wiki/Folder-Structure``)**

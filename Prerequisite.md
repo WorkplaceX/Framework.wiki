@@ -10,4 +10,4 @@ The following software needs to be installed:
 
 When installing Visual Studio 2017 select these components:
 
-![Setup](https://github.com/WorkplaceX/Framework/blob/master/Framework.BuildTool/Doc/VisualStudioPrerequisite.png)
+![Setup](https://github.com/WorkplaceX/Framework/blob/master/Doc/VisualStudioPrerequisite.png)

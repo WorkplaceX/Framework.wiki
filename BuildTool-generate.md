@@ -1,4 +1,4 @@
-Run generate command:
+Run generate command to write C# classes.
 
 ```cmd
 cd BuildTool

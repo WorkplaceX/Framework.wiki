@@ -8,5 +8,5 @@ Following list describes the folder structure:
 * **Submodule/Client/** (Angular 4 client)
 * **Submodule/Framework/** (WorkplaceX framework library)
 * **Submodule/Framework.BuildTool/** (WorkplaceX BuildTool library)
-* **Submodule/UnitTest/** (WorkplaceX library unit tests)
-* **Submodule/UniversalExpress/** (Angular 4 server side rendering to run in Visual Studio)
+* **Submodule/Framework.UnitTest/** (WorkplaceX library unit tests)
+* **Submodule/Framework.UniversalExpress/** (Angular 4 server side rendering to run in Visual Studio)

@@ -9,3 +9,7 @@ Open help like this:
 cd BuildTool
 dotnet run -- --help
 ```
+
+Run BuildTool from Visual Studio. Commands often used can be called with a short cut as number.
+
+![BuildTool](https://github.com/WorkplaceX/Framework/blob/master/Doc/BuildTool.png)

@@ -4,7 +4,7 @@
 
 ***
 
-**BuildTool**
+**[BuildTool](https://github.com/WorkplaceX/Framework/wiki/BuildTool)**
 * **[connection](https://github.com/WorkplaceX/Framework/wiki/BuildTool-connection)**
 * **[generate](https://github.com/WorkplaceX/Framework/wiki/BuildTool-generate)**
 * **[runSql](https://github.com/WorkplaceX/Framework/wiki/BuildTool-runSql)**

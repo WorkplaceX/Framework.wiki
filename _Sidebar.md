@@ -2,8 +2,6 @@
 
 **[Folder Structure](https://github.com/WorkplaceX/Framework/wiki/Folder-Structure``)**
 
-***
-
 **[BuildTool](https://github.com/WorkplaceX/Framework/wiki/BuildTool)**
 * **[connection](https://github.com/WorkplaceX/Framework/wiki/BuildTool-connection)**
 * **[generate](https://github.com/WorkplaceX/Framework/wiki/BuildTool-generate)**

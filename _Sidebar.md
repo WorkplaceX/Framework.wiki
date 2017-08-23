@@ -1,6 +1,6 @@
 **[Prerequisite](https://github.com/WorkplaceX/Framework/wiki/Prerequisite)**
 
-**[Folder Structure](https://github.com/WorkplaceX/Framework/wiki/Folder-Structure``)**
+**[Folder Structure](https://github.com/WorkplaceX/Framework/wiki/Folder-Structure)**
 
 **[BuildTool](https://github.com/WorkplaceX/Framework/wiki/BuildTool)**
 * **[connection](https://github.com/WorkplaceX/Framework/wiki/BuildTool-connection)**

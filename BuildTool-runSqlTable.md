@@ -1,10 +1,14 @@
-Run BuildTool runSqlTable command:
+BuildTool runSqlTable command:
 
 ```cmd
 cd BuildTool
 dotnet run -- runSqlTable
 ```
 
-In C# code defined classes are writen to database. For example to table "FrameworkColumn". This meta data is used for configuration for example in sql view "FrameworkConfigColumnView".
+List of in C# code defined classes is written to database. This meta data is used for example for configuration in sql view "FrameworkConfigColumnView".
 
-
+Following tables are populated with data:
+* **FrameworkApplication** (List of application instances)
+* **FrameworkApplicationType** (List of all in C# code declared database columns)
+* **FrameworkTable** (List of all in C# code declared database tables)
+* **FrameworkColumn** (List of all in C# code declared database columns)

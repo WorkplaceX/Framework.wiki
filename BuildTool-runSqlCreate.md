@@ -15,3 +15,13 @@ The reverse function runs all scripts in "SqlDrop" folders and removes the table
 cd BuildTool
 dotnet run -- runSqlCreate --drop
 ```
+
+## Meta Data
+A list of in C# code defined classes is written to the database. This meta data is used for example for configuration in sql view "FrameworkConfigColumnView".
+
+Following tables are populated with data:
+
+FrameworkApplication (List of application instances)
+FrameworkApplicationType (List of all in C# code declared database columns)
+FrameworkTable (List of all in C# code declared database tables)
+FrameworkColumn (List of all in C# code declared database columns)

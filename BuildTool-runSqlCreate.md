@@ -17,7 +17,7 @@ dotnet run -- runSqlCreate --drop
 ```
 
 ## Meta Data
-A list of in C# code defined classes is written to the database. This meta data is used for example for configuration in sql view "FrameworkConfigColumnView".
+Additionally a list of in C# code defined classes is written to the database. This meta data is used for example for configuration in sql view "FrameworkConfigColumnView".
 
 Following tables are populated with data:
 

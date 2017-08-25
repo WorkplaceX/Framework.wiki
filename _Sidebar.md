@@ -11,3 +11,5 @@
 * **[runSqlCreate](https://github.com/WorkplaceX/Framework/wiki/BuildTool-runSqlCreate)**
 
 **[Continues Integration](https://github.com/WorkplaceX/Framework/wiki/Continues-Integration)** (CI)
+
+**[index.html](https://github.com/WorkplaceX/Framework/wiki/index.html)** (Master Page)

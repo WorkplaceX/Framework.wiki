@@ -4,10 +4,10 @@
 
 **[Folder Structure](https://github.com/WorkplaceX/Framework/wiki/Folder-Structure)**
 
-**[BuildTool](../BuildTool)**
-* **[installAll](../BuildTool-installAll)**
-* **[connection](../BuildTool-connection)** (ConnectionString)
-* **[generate](../BuildTool-generate)** (Generate C# code)
-* **[runSqlCreate](../BuildTool-runSqlCreate)**
+**[BuildTool](https://github.com/WorkplaceX/Framework/wiki/BuildTool)**
+* **[installAll](https://github.com/WorkplaceX/Framework/wiki/BuildTool-installAll)**
+* **[connection](https://github.com/WorkplaceX/Framework/wiki/BuildTool-connection)** (ConnectionString)
+* **[generate](https://github.com/WorkplaceX/Framework/wiki/BuildTool-generate)** (Generate C# code)
+* **[runSqlCreate](https://github.com/WorkplaceX/Framework/wiki/BuildTool-runSqlCreate)**
 
-**[Continues Integration](../Continues-Integration)** (CI)
+**[Continues Integration](https://github.com/WorkplaceX/Framework/wiki/Continues-Integration)** (CI)

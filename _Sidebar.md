@@ -11,6 +11,7 @@
 * **[runSqlCreate](https://github.com/WorkplaceX/Framework/wiki/BuildTool-runSqlCreate)**
 
 **[Application](https://github.com/WorkplaceX/Framework/wiki/Application)**
+* **[Master Detail](https://github.com/WorkplaceX/Framework/wiki/Application-Master-Detail)** (Master detail relations)
 
 **[Continues Integration](https://github.com/WorkplaceX/Framework/wiki/Continues-Integration)** (CI)
 

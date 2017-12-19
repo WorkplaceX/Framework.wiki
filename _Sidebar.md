@@ -1,3 +1,5 @@
+**[Hosting](https://github.com/WorkplaceX/Framework/wiki/Hosting)**
+
 **[Setup](https://github.com/WorkplaceX/Framework/wiki/Setup)**
 
 **[Prerequisite](https://github.com/WorkplaceX/Framework/wiki/Prerequisite)**

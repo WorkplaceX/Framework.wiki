@@ -4,7 +4,7 @@ WorkplaceX is an open source framework to develop database applications. It's bu
 * Angular 4
 * MS-SQL Server
 
-No further third party components are required.
+No further third party components required.
 
 ## Get started
 

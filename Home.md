@@ -8,4 +8,4 @@ No further third party components required.
 
 ## Get started
 
-In order to get started use [ApplicationStart](https://github.com/WorkplaceX/ApplicationStart) repository. It's a simple hello world application.
+In order to get started use [ApplicationStart](https://github.com/WorkplaceX/ApplicationHelloWorld) repository. It's a simple hello world application.

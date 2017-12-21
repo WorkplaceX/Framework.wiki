@@ -30,3 +30,8 @@ namespace Application
 ![IISSetup](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISInstall.png)
 
 ![IISConfig](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISConfig.jpg)
+
+# IIS Express
+When running in Visual Studio configure IIS Express like this:
+
+![IISExpressConfig](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISExpressConfig.png)

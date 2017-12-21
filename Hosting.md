@@ -12,6 +12,6 @@ To query "user login name" in a company network, on premise IIS has to be config
 * Enable "Windows Authentication". If not shown restart IIS
 * Make sure "Anonymous Authentication" is enabled. Necessary for node. Throws HTTP Error 401 (Unauthorized)
 
-![IISSetup](https://github.com/WorkplaceX/Framework/blob/master/Doc/IISSetup.png)
+![IISSetup](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISInstall.png)
 
-![IISConfig](https://github.com/WorkplaceX/Framework/blob/master/Doc/IISConfigSetup.png)
+![IISConfig](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISConfig.jpg)

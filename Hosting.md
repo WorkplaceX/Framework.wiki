@@ -15,16 +15,7 @@ To query "Windows User Login Name" in a company network, on premise IIS has to b
 Get "Windows User Login Name" like this:
 
 ```CSharp
-namespace Application
-{
-    public class PageMain : Page
-    {
-        protected override void InitJson(App app)
-        {
-            string userName = app.WebController.HttpContext.User.Identity.Name;
-        }
-    }
-}
+string userName = new HttpContextAccessor().HttpContext.User.Identity.Name;
 ```
 
 ![IISSetup](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISInstall.png)

@@ -17,6 +17,13 @@ Get "Windows User Login Name" like this:
 ```CSharp
 string userName = new HttpContextAccessor().HttpContext.User.Identity.Name;
 ```
+IIS throws by default a null reference exception. Add the following line to Startup.cs
+
+```CSharp
+services.AddSingleton<IHttpContextAccessor, HttpContextAccessor>();
+```
+
+Now new HttpContextAccessor(); should work!
 
 ![IISSetup](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISInstall.png)
 

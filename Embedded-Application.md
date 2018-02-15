@@ -1,5 +1,3 @@
-# Embedded Application
-
 WorkplaceX business applications can run as stand alone applications or embedded for example in a company web page.
 
 Add the following minimal code to your page

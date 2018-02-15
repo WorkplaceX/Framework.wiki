@@ -19,3 +19,4 @@ Add the following minimal code to your page:
     </body>
 </html>
 ```
+The div tag with "data-app" attribute is the location where the application is rendered.

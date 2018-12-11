@@ -29,6 +29,8 @@ Now new HttpContextAccessor(); should work!
 
 ![IISConfig](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISConfig.jpg)
 
+![IISAppPool](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISAppPool.png)
+
 ![IISConfigDist](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISConfigDist.png)
 
 # IIS Express

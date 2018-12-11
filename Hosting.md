@@ -29,6 +29,8 @@ Now new HttpContextAccessor(); should work!
 
 ![IISConfig](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISConfig.jpg)
 
+![IISConfigDist](https://raw.githubusercontent.com/WorkplaceX/Framework/master/Doc/IISConfigDist.png)
+
 # IIS Express
 When running in Visual Studio configure IIS Express like this:
 

@@ -14,7 +14,7 @@ All source code in the folder "Submodule" is code coming from the open source fr
 In order to update to the latest WorkplaceX verson just go into the folder "Submodule" and type "git pull" on command line.
 
 ```cmd
-cd Submodule
+cd Framework
 git pull
 ```
 

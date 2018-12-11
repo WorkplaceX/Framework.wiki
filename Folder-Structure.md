@@ -2,11 +2,10 @@
 
 Following list describes the folder structure:
 * **Application/** (Application business logic as .NET Core program)
-* **BuildTool/** (All build tools to compile and run application. Also used for CI)
-* **Server/** (ASP.NET Core server to start the application)
-* **Submodule/** (WorkplaceX framework)
-* **Submodule/Client/** (Angular 4 client)
-* **Submodule/Framework/** (WorkplaceX framework library)
-* **Submodule/Framework.BuildTool/** (WorkplaceX BuildTool library)
-* **Submodule/Framework.UnitTest/** (WorkplaceX library unit tests)
-* **Submodule/Framework.UniversalExpress/** (Angular 4 server side rendering to run in Visual Studio)
+* **Application.Cli/** (All build tools to compile and run application. Also used for CI)
+* **Application.Server/** (ASP.NET Core server to start the application)
+* **Framework/** (WorkplaceX framework)
+* **Framework/Client/** (Angular client)
+* **Framework/Framework/** (WorkplaceX framework library)
+* **Framework/Framework.Cli/** (WorkplaceX BuildTool library)
+* **Framework/Framework.Test/** (WorkplaceX library unit tests)

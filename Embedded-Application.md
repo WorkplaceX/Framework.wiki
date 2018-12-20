@@ -5,18 +5,18 @@ Add the following minimal code to your page:
 ```html
 <html>
     <head>
-      <link rel="stylesheet" href="http://demo.workplacex.com/styles.css?embedded">
-      <link rel="stylesheet" href="http://demo.workplacex.com/stylesApplication.css?embedded" />
+        <!-- Framework css-->
+        <link rel="stylesheet" href="https://demo.workplacex.org/frameworkStyle.css?embedded">
     </head>
     <body>
         <h1>This is the demo application</h1>
-        <div data-app=""></div>
-        <script>var browserJson = {"RequestUrl":"http://demo.workplacex.com/"};</script>
-        <script src="http://demo.workplacex.com/inline.bundle.js"></script>
-        <script src="http://demo.workplacex.com/polyfills.bundle.js"></script>
-        <script src="http://demo.workplacex.com/vendor.bundle.js"></script>
-        <script src="http://demo.workplacex.com/main.bundle.js"></script>
+        <data-app></data-app>
+        <script>var browserJson = {"EmbeddedUrl":"https://demo.workplacex.com/"};</script>
+        <script src="https://demo.workplacex.org/runtime.js"></script>
+        <script src="https://demo.workplacex.org/polyfills.js"></script>
+        <script src="https://demo.workplacex.org/main.js"></script>
+        <script src="https://demo.workplacex.org/bundle.js"></script>
     </body>
 </html>
 ```
-The div tag with "data-app" attribute is the location where the application is rendered.
+The "data-app" html tag is the location where the application is rendered.
